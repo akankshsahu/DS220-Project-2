@@ -1,2 +1,2 @@
 # DS220-Project-2
-This project clean and analyzes a dataset about mammal sleep and size relationships. 
+This project clean and analyzes a dataset about mammal sleep and size relationships. The Jupyter notebook [sleep_analysis.ipynb](sleep_analysis.ipynb).
